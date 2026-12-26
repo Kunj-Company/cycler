@@ -12,7 +12,8 @@
 <p align="center">
   <b>A personal cycling app for Android.</b><br>
   Record rides with the screen off, plan routes and loops, and look back on every ride.<br>
-  No account, no ads. Your rides stay on your phone.<br>
+  No account, no ads. Rides, routes and photos are stored on your phone.<br>
+  <a href="#anonymous-usage-stats">Anonymous usage stats</a> are on by default, and one switch turns them off.<br>
   <a href="https://cycler.kunj.company/">cycler.kunj.company</a>
 </p>
 
@@ -127,19 +128,29 @@ account and there are no ads. Only these requests leave the phone:
 | Traffic signals | Overpass API | When you open or follow a ride or route | A bounding box around the route |
 | Usage stats | Cycler's stats server (Cloudflare) | Daily check; each finished week is sent once, if stats are on | Counts, km totals and about 10 km start/end areas; see below |
 
-**Anonymous usage stats** are on by default, with a one-time notice on first launch. Once a
-week Cycler sends counts (days the app was opened, rides, kilometres, features used) under a
-random stats ID, and separately, with no ID, the squares of about 10 km where saved rides started and
-ended. No routes, exact positions, search text, ride details or device IDs. The server does
-not store your IP address. Turn it off in **Settings → Privacy**; to delete what was sent,
-email the stats ID shown there to hellokunjcompany@gmail.com. Every field is listed in
-[docs/ANALYTICS.md](docs/ANALYTICS.md).
-
 Apart from the stats server, these are free community servers with no API keys. Maps, planning and weather need
 internet; recording does not. A backup is a zip file you save yourself. Photos in it keep
 their original metadata, including where they were taken. Android cloud backup is off.
 The same list is in the app under **About → Privacy**; the full policy is in
 [docs/PRIVACY.md](https://github.com/Kunj-Company/cycler/blob/main/docs/PRIVACY.md).
+
+### Anonymous usage stats
+
+These are on by default, and a one-time notice tells you so on first launch. They show how
+many people ride with Cycler and which features matter.
+
+- **Sent once a week:** days the app was opened, rides, kilometres and features used, under
+  a random stats ID.
+- **Sent separately, with no ID:** the squares of about 10 km where saved rides started and
+  ended.
+- **Never sent:** routes, exact positions, search text, ride details or device IDs. The
+  server does not store your IP address.
+- **To turn them off:** Settings → Privacy → Share anonymous stats.
+- **To delete what was sent:** email the stats ID shown there to
+  hellokunjcompany@gmail.com. The 10 km squares carry no ID, so they cannot be traced back
+  to you or deleted one by one.
+
+Every field is listed in [docs/ANALYTICS.md](docs/ANALYTICS.md).
 
 ## Build from source
 
