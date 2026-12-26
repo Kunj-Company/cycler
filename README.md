@@ -23,6 +23,17 @@
 
 ---
 
+## Is it for you?
+
+**Yes, if** you ride for fun or fitness, want to plan a route or a loop without a
+subscription, and like to keep your own data.
+
+**Use it with Strava.** Export a ride as FIT, TCX or GPX and upload the file there, so your
+friends still see it.
+
+**Not yet, if** you need an iPhone app, a feed of friends, or automatic upload to other
+services. Cycler is in beta, so keep a backup of rides you care about.
+
 ## Record
 
 Live map with weather, distance, speed, moving time, climb and auto-pause. Recording keeps
@@ -151,6 +162,11 @@ many people ride with Cycler and which features matter.
   to you or deleted one by one.
 
 Every field is listed in [docs/ANALYTICS.md](docs/ANALYTICS.md).
+
+## Feedback
+
+Something broke, or a ride looks wrong? [Open an issue](https://github.com/Kunj-Company/cycler/issues)
+or write to hellokunjcompany@gmail.com. Say which phone and which Cycler version you use.
 
 ## Build from source
 
